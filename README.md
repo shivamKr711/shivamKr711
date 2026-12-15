@@ -96,10 +96,21 @@ Technical intake · Boolean sourcing · Candidate screening · Full-cycle recrui
 
 ## Placement highlights
 
-- **Java full-stack:** Placed a senior developer on a financial-services engagement.
-- **Data engineering:** Placed a candidate on a full-time banking engagement.
+### Sai Kartheek Marupudi | Mphasis / State Street Bank
 
-In their feedback, candidates highlighted clear communication, thorough interview preparation, and timely updates throughout the process.
+I placed Sai Kartheek through **Mphasis** for a **State Street Bank** engagement.
+
+**LinkedIn recommendation:** Sai highlighted clear communication, preparation, and responsiveness.
+
+![Cropped LinkedIn recommendation from Sai Kartheek Marupudi](./sai-kartheek-recommendation.png)
+
+### Pandi Kaliappan | Wipro / U.S. Bank
+
+I placed Pandi through **Wipro** on a **full-time U.S. Bank** project.
+
+**LinkedIn recommendation:** Pandi highlighted interview preparation, timely updates, and support throughout the Wipro interview process.
+
+![Cropped LinkedIn recommendation from Pandi Kaliappan](./pandi-kaliappan-recommendation.png)
 
 ---
 
