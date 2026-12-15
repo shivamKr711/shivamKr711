@@ -6,7 +6,7 @@
 
 I turn engineering requirements into focused searches. My core work is sourcing **Java, front-end, back-end, and full-stack engineers**. I also take on selected Python, AI/ML, and cybersecurity searches, including CyberArk privileged access management (PAM).
 
-**[01 / Hiring coverage](#hiring-coverage)** · **[02 / Sourcing workflow](#sample-sourcing-workflow-java-back-end)** · **[03 / Screening cards](#screening-cards)** · **[04 / Contact](#contact)**
+**[01 / Hiring coverage](#hiring-coverage)** · **[02 / Sourcing workflow](#sample-sourcing-workflow-java-back-end)** · **[03 / Screening cards](#screening-cards)** · **[04 / Placements](#placement-highlights)** · **[05 / Contact](#contact)**
 
 ---
 
@@ -92,7 +92,18 @@ Technical intake · Boolean sourcing · Candidate screening · Full-cycle recrui
 
 ---
 
-`04 / CONNECT`
+`04 / RECRUITING OUTCOMES`
+
+## Placement highlights
+
+- **Java full-stack:** Placed a senior developer on a financial-services engagement.
+- **Data engineering:** Placed a candidate on a full-time banking engagement.
+
+In their feedback, candidates highlighted clear communication, thorough interview preparation, and timely updates throughout the process.
+
+---
+
+`05 / CONNECT`
 
 ## Contact
 
