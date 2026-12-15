@@ -1,8 +1,8 @@
 # Shivam Kumar Tripathi
 
-**Senior US IT Recruiter · Banking & FinTech Technology Hiring**
+**Senior US IT Recruiter · Java, Front-End, Back-End & Full-Stack Hiring**
 
-I turn technical job requirements into focused searches and practical screening questions. I recruit across cloud and platform engineering, DevSecOps, cybersecurity, software engineering, and data and AI/ML for US teams.
+I source software engineers for US teams, including banking and FinTech. Most of my searches are for Java developers and front-end, back-end, and full-stack engineers. I also take on selected searches for Python developers, AI/ML engineers, and cybersecurity specialists, including CyberArk for privileged access management (PAM).
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/shivamktripathi/)
 
@@ -11,19 +11,19 @@ I turn technical job requirements into focused searches and practical screening 
 ## Technical Recruiting Playbook
 
 > [!NOTE]
-> **My screening rule:** A tool on a résumé is a search signal. A candidate explaining what they owned, why they chose it, and how they handled a failure is stronger evidence.
+> **My screening rule:** A tool on a résumé is a search signal. A candidate explaining what they built, why they chose it, and how they tested it is stronger evidence.
 
-| Hiring area | Search signals | What I verify in the screen |
+| Hiring area | Example search signals | What I look for in a screen |
 | :--- | :--- | :--- |
-| Cloud & platform engineering | OpenShift, Kubernetes, Linux, CI/CD | Ownership of deployments, rollbacks, and production support |
-| DevSecOps & cybersecurity | Harness, GitHub Actions, security gates, vulnerability management | Which checks blocked releases and how findings were resolved |
-| Software & data engineering | TypeScript, Angular, Python, APIs, ETL | Which components or pipelines the candidate owned and how they tested them |
+| **Java & back-end** | Java, Spring Boot, REST APIs, SQL | Services and APIs the candidate owned, plus how they tested and supported them |
+| **Front-end** | React, Angular, TypeScript | Interfaces the candidate shipped and how they handled state, accessibility, and testing |
+| **Full-stack** | Java or Spring Boot with React or Angular | A feature the candidate delivered from the UI through the API and data layer |
 
-### Sample sourcing workflow: OpenShift + Harness
+### Sample sourcing workflow: Java back-end
 
-1. **Start with a focused search:** `Harness AND ("Red Hat OpenShift" OR OpenShift)`. Apply location and work-arrangement filters separately.
-2. **Check for evidence of ownership:** Look for pipelines the candidate built or maintained, deployment environments they supported, and incidents they helped resolve.
-3. **Ask one concrete question:** “Walk me through a Harness pipeline you owned that deployed to OpenShift. What triggered it, and how did you handle a failed rollout?”
+1. Start with `Java AND ("Spring Boot" OR "Spring Framework") AND (REST OR microservices)`. Apply location and work-arrangement filters separately.
+2. Check for evidence of hands-on ownership: what the candidate built, what they tested, and what reached production.
+3. Ask: “Walk me through a Java service you owned. What did its API do, and how did you test it before release?”
 
 ### How I work
 
